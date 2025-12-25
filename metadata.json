@@ -1,0 +1,8 @@
+{
+  "name": "DigitalHub - متجر النبض الرقمي",
+  "description": "منصة متطورة لبيع المنتجات الرقمية والاشتراكات البرمجية، تتميز بتصميم عصري ودعم كامل للغة العربية مع مساعد ذكي مدعوم بـ Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
